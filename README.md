@@ -35,4 +35,4 @@ src/
 
 ## Delivery
 
-Every push runs the checks in GitHub Actions. Vercel builds a preview for each pull request and publishes `main` to https://bekzod.dev.
+Every push to `main` and every pull request runs the checks in GitHub Actions. Vercel builds a preview for each pull request. A push to `main` reaches https://bekzod.dev only after the `check` job passes; until then the previous version stays live.
