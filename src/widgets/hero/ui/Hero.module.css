@@ -1,0 +1,174 @@
+.hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.06fr);
+  align-items: center;
+  min-height: min(100svh, 940px);
+  padding: 68px var(--pad) 0;
+  background: var(--orange);
+  overflow: clip;
+}
+.copy {
+  position: relative;
+  z-index: 2;
+  max-width: 640px;
+  padding: 48px 0;
+}
+.hero h1 {
+  font-size: clamp(44px, 5.7vw, 96px);
+  line-height: 0.96;
+  font-weight: 800;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+.hero p {
+  max-width: 33em;
+  margin-top: 26px;
+  font-size: 20px;
+  text-wrap: pretty;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+.stage {
+  position: relative;
+  align-self: end;
+  justify-self: center;
+  width: min(100%, 700px, 74svh);
+  aspect-ratio: 1 / 1.12;
+}
+.portrait {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 76%;
+  max-width: none;
+  transform: translateX(-50%);
+}
+.brace {
+  position: absolute;
+  width: 30%;
+}
+.braceLeft {
+  left: -3%;
+  bottom: 7%;
+  animation: from-left 0.9s cubic-bezier(0.2, 0.9, 0.25, 1.1) both;
+}
+.braceRight {
+  right: -4%;
+  top: 3%;
+  animation: from-right 0.9s 0.08s cubic-bezier(0.2, 0.9, 0.25, 1.1) both;
+}
+
+.pill {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 54px;
+  padding: 0 22px 0 8px;
+  border-radius: 99px;
+  font-size: 19px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: transform 0.25s;
+}
+.pill:hover {
+  transform: translateY(-4px);
+}
+.pillIcon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--ink);
+}
+.pillIcon svg {
+  width: 23px;
+}
+.pillBank {
+  left: -3%;
+  top: 55%;
+  background: var(--sky);
+}
+.pillMobile {
+  right: -5%;
+  top: 49%;
+  background: #fff;
+}
+.pillMobile .pillIcon {
+  background: var(--orange);
+}
+.pillGov {
+  left: 3%;
+  bottom: 8%;
+  background: #143d3a;
+  color: #fff;
+}
+.pillMentor {
+  right: -1%;
+  bottom: 14%;
+  background: #ffd23f;
+}
+@media (max-width: 820px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .copy {
+    padding: 44px 0 20px;
+  }
+  .hero p {
+    font-size: 19px;
+  }
+  .stage {
+    width: min(100%, 520px);
+  }
+  .pill {
+    min-height: 46px;
+    padding: 0 16px 0 6px;
+    gap: 8px;
+    font-size: 16px;
+  }
+  .pillIcon {
+    width: 34px;
+    height: 34px;
+  }
+  .pillIcon svg {
+    width: 20px;
+  }
+  .pillBank {
+    left: -2%;
+    top: 60%;
+  }
+  .pillMobile {
+    right: -2%;
+    top: 46%;
+  }
+  .pillGov {
+    left: -2%;
+    bottom: 1%;
+  }
+  .pillMentor {
+    right: -2%;
+    bottom: 14%;
+  }
+}
+@keyframes from-left {
+  from {
+    transform: translateX(-60%) rotate(-24deg);
+    opacity: 0;
+  }
+}
+@keyframes from-right {
+  from {
+    transform: translateX(60%) rotate(24deg);
+    opacity: 0;
+  }
+}

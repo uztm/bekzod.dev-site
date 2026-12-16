@@ -1,0 +1,39 @@
+.clock {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 46px;
+}
+.clock label {
+  font-size: 17px;
+}
+.clock output {
+  min-width: 2.6em;
+  font: 750 34px/1 var(--display);
+  font-variant-numeric: tabular-nums;
+}
+.clock input {
+  width: clamp(130px, 11vw, 260px);
+  height: 44px;
+  margin: 0;
+  accent-color: var(--orange);
+  cursor: pointer;
+}
+.clock button {
+  min-height: 44px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+@media (max-width: 820px) {
+  .clock {
+    flex-wrap: wrap;
+  }
+  .clock input {
+    order: 1;
+    width: 100%;
+  }
+  .clock {
+    width: 100%;
+  }
+}

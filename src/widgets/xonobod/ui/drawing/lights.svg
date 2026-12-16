@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="scene-art scene-lights" viewBox="0 0 1600 800" aria-hidden="true">
+<defs>
+<radialGradient id="xonobod-glow">
+<stop offset="0" stop-color="#ffe9a8" stop-opacity=".95"/>
+<stop offset=".35" stop-color="#ffc861" stop-opacity=".45"/>
+<stop offset="1" stop-color="#ffb13d" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<circle cx="1180" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1180" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1218" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1218" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1256" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1256" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1294" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1294" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1332" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1332" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1370" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1370" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1408" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1408" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1446" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1446" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1484" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1484" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1522" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1522" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1560" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1560" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<circle cx="1598" cy="384" r="3.4" fill="#fff3cf"/>
+<circle cx="1598" cy="384" r="24" fill="url(#xonobod-glow)"/>
+<rect x="1306" y="374" width="8" height="10" fill="#ffd071"/>
+<rect x="1320" y="374" width="8" height="10" fill="#ffd071"/>
+<text x="630" y="440" textLength="312" lengthAdjust="spacingAndGlyphs" font-size="74" font-weight="800" font-family="'Sofia Sans Variable', 'Sofia Sans', sans-serif" fill="#b4ff5e">ХОНОБОД
+</text>
+<circle cx="786" cy="414" r="190" fill="url(#xonobod-glow)" opacity=".28"/>
+<g class="wheel-turn">
+<circle cx="848" cy="236" r="68" fill="none" stroke="#ff7a3d" stroke-width="4"/>
+<circle cx="916" cy="236" r="7" fill="#ffd23f"/>
+<circle cx="913.7" cy="253.6" r="4" fill="#ff7a3d"/>
+<circle cx="906.9" cy="270" r="7" fill="#7fe0ff"/>
+<circle cx="896.1" cy="284.1" r="4" fill="#ffd23f"/>
+<circle cx="882" cy="294.9" r="7" fill="#ffd23f"/>
+<circle cx="865.6" cy="301.7" r="4" fill="#ff7a3d"/>
+<circle cx="848" cy="304" r="7" fill="#7fe0ff"/>
+<circle cx="830.4" cy="301.7" r="4" fill="#ffd23f"/>
+<circle cx="814" cy="294.9" r="7" fill="#ffd23f"/>
+<circle cx="799.9" cy="284.1" r="4" fill="#ff7a3d"/>
+<circle cx="789.1" cy="270" r="7" fill="#7fe0ff"/>
+<circle cx="782.3" cy="253.6" r="4" fill="#ffd23f"/>
+<circle cx="780" cy="236" r="7" fill="#ffd23f"/>
+<circle cx="782.3" cy="218.4" r="4" fill="#ff7a3d"/>
+<circle cx="789.1" cy="202" r="7" fill="#7fe0ff"/>
+<circle cx="799.9" cy="187.9" r="4" fill="#ffd23f"/>
+<circle cx="814" cy="177.1" r="7" fill="#ffd23f"/>
+<circle cx="830.4" cy="170.3" r="4" fill="#ff7a3d"/>
+<circle cx="848" cy="168" r="7" fill="#7fe0ff"/>
+<circle cx="865.6" cy="170.3" r="4" fill="#ffd23f"/>
+<circle cx="882" cy="177.1" r="7" fill="#ffd23f"/>
+<circle cx="896.1" cy="187.9" r="4" fill="#ff7a3d"/>
+<circle cx="906.9" cy="202" r="7" fill="#7fe0ff"/>
+<circle cx="913.7" cy="218.4" r="4" fill="#ffd23f"/>
+<path d="M848 236L916 236" fill="none" stroke="#ffd98a" stroke-width="1.6"/>
+<path d="M848 236L882 294.9" fill="none" stroke="#ffd98a" stroke-width="1.6"/>
+<path d="M848 236L814 294.9" fill="none" stroke="#ffd98a" stroke-width="1.6"/>
+<path d="M848 236L780 236" fill="none" stroke="#ffd98a" stroke-width="1.6"/>
+<path d="M848 236L814 177.1" fill="none" stroke="#ffd98a" stroke-width="1.6"/>
+<path d="M848 236L882 177.1" fill="none" stroke="#ffd98a" stroke-width="1.6"/>
+</g>
+<circle cx="848" cy="236" r="120" fill="url(#xonobod-glow)" opacity=".5"/>
+<rect x="529" y="672" width="11" height="13" fill="#ffd071"/>
+<circle cx="534" cy="678" r="20" fill="url(#xonobod-glow)"/>
+<rect x="553" y="672" width="11" height="13" fill="#ffd071"/>
+<circle cx="558" cy="678" r="20" fill="url(#xonobod-glow)"/>
+<rect x="615" y="678" width="11" height="13" fill="#ffd071"/>
+<circle cx="620" cy="684" r="20" fill="url(#xonobod-glow)"/>
+<rect x="723" y="666" width="11" height="13" fill="#ffd071"/>
+<circle cx="728" cy="672" r="20" fill="url(#xonobod-glow)"/>
+<rect x="747" y="666" width="11" height="13" fill="#ffd071"/>
+<circle cx="752" cy="672" r="20" fill="url(#xonobod-glow)"/>
+<rect x="797" y="676" width="11" height="13" fill="#ffd071"/>
+<circle cx="802" cy="682" r="20" fill="url(#xonobod-glow)"/>
+<rect x="821" y="676" width="11" height="13" fill="#ffd071"/>
+<circle cx="826" cy="682" r="20" fill="url(#xonobod-glow)"/>
+<rect x="875" y="662" width="11" height="13" fill="#ffd071"/>
+<circle cx="880" cy="668" r="20" fill="url(#xonobod-glow)"/>
+<rect x="923" y="662" width="11" height="13" fill="#ffd071"/>
+<circle cx="928" cy="668" r="20" fill="url(#xonobod-glow)"/>
+<rect x="1005" y="674" width="11" height="13" fill="#ffd071"/>
+<circle cx="1010" cy="680" r="20" fill="url(#xonobod-glow)"/>
+<rect x="1061" y="668" width="11" height="13" fill="#ffd071"/>
+<circle cx="1066" cy="674" r="20" fill="url(#xonobod-glow)"/>
+<rect x="1085" y="668" width="11" height="13" fill="#ffd071"/>
+<circle cx="1090" cy="674" r="20" fill="url(#xonobod-glow)"/>
+<circle cx="240" cy="640" r="120" fill="url(#xonobod-glow)"/>
+<path d="M219 686V630C219 616.6 231.6 609 240 604C248.4 609 261 616.6 261 630V686Z" fill="#ffb84a" opacity=".75"/>
+<path d="M161 664V626.9C161 619.2 168.2 614.9 173 612C177.8 614.9 185 619.2 185 626.9V664Z" fill="#ffc04d"/>
+<path d="M295 664V626.9C295 619.2 302.2 614.9 307 612C311.8 614.9 319 619.2 319 626.9V664Z" fill="#ffc04d"/>
+<circle cx="454" cy="690" r="60" fill="url(#xonobod-glow)"/>
+<rect x="1208" y="646" width="30" height="56" fill="#ffc04d"/>
+<rect x="1250" y="646" width="26" height="22" fill="#ffd071"/>
+<circle cx="1242" cy="660" r="80" fill="url(#xonobod-glow)"/>
+<circle cx="623" cy="618" r="62" fill="url(#xonobod-glow)"/>
+<rect x="614" y="609" width="18" height="6" fill="#fff6d8" rx="3"/>
+<rect x="610" y="752" width="26" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="615" y="763" width="16" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="612.5" y="774" width="21" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="618.5" y="785" width="9" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<circle cx="778" cy="618" r="62" fill="url(#xonobod-glow)"/>
+<rect x="769" y="609" width="18" height="6" fill="#fff6d8" rx="3"/>
+<rect x="765" y="752" width="26" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="770" y="763" width="16" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="767.5" y="774" width="21" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="773.5" y="785" width="9" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<circle cx="933" cy="618" r="62" fill="url(#xonobod-glow)"/>
+<rect x="924" y="609" width="18" height="6" fill="#fff6d8" rx="3"/>
+<rect x="920" y="752" width="26" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="925" y="763" width="16" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="922.5" y="774" width="21" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="928.5" y="785" width="9" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<circle cx="1088" cy="618" r="62" fill="url(#xonobod-glow)"/>
+<rect x="1079" y="609" width="18" height="6" fill="#fff6d8" rx="3"/>
+<rect x="1075" y="752" width="26" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="1080" y="763" width="16" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="1077.5" y="774" width="21" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<rect x="1083.5" y="785" width="9" height="4" fill="#ffd98a" rx="2" opacity=".75"/>
+<g data-cabin="0" transform="translate(932.9 311.8)">
+<rect x="-11" y="19" width="22" height="12" fill="#ffe08a" rx="2"/>
+<circle cx="0" cy="26" r="34" fill="url(#xonobod-glow)"/>
+</g>
+<g data-cabin="1" transform="translate(1044.6 414.8)">
+<rect x="-11" y="19" width="22" height="12" fill="#ffe08a" rx="2"/>
+<circle cx="0" cy="26" r="34" fill="url(#xonobod-glow)"/>
+</g>
+<g data-cabin="2" transform="translate(1156.3 517.8)">
+<rect x="-11" y="19" width="22" height="12" fill="#ffe08a" rx="2"/>
+<circle cx="0" cy="26" r="34" fill="url(#xonobod-glow)"/>
+</g>
+<g data-cabin="3" transform="translate(1228.1 559.3)">
+<rect x="-11" y="19" width="22" height="12" fill="#ffe08a" rx="2"/>
+<circle cx="0" cy="26" r="34" fill="url(#xonobod-glow)"/>
+</g>
+<g data-cabin="4" transform="translate(1116.4 456.3)">
+<rect x="-11" y="19" width="22" height="12" fill="#ffe08a" rx="2"/>
+<circle cx="0" cy="26" r="34" fill="url(#xonobod-glow)"/>
+</g>
+<g data-cabin="5" transform="translate(1004.8 353.3)">
+<rect x="-11" y="19" width="22" height="12" fill="#ffe08a" rx="2"/>
+<circle cx="0" cy="26" r="34" fill="url(#xonobod-glow)"/>
+</g>
+</svg>

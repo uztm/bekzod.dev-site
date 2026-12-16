@@ -1,0 +1,85 @@
+.swing {
+  transform-origin: 50% 0;
+  transition: transform 0.8s cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+.wrap:hover .swing {
+  transform: rotate(-3deg);
+}
+.strap {
+  width: 84px;
+  height: 150px;
+  margin: 0 auto;
+  background: var(--orange);
+}
+.clip {
+  display: block;
+  width: 80px;
+  margin: -10px auto -34px;
+  position: relative;
+  z-index: 1;
+}
+.badge {
+  position: relative;
+  padding: 20px;
+  border-radius: 34px;
+  background: var(--paper);
+  color: var(--ink);
+}
+.slot {
+  display: block;
+  width: 74px;
+  height: 14px;
+  margin: 0 auto 18px;
+  border-radius: 9px;
+  background: #000;
+}
+.photo {
+  position: relative;
+  height: 350px;
+  border-radius: 22px;
+  background: radial-gradient(circle at 92% 62%, var(--orange) 0 44%, transparent 44.4%) #dfdbd6;
+  overflow: clip;
+}
+.photo img {
+  position: absolute;
+  top: 22px;
+  left: 50%;
+  width: 92%;
+  max-width: none;
+  transform: translateX(-50%);
+}
+.name {
+  margin-top: 22px;
+  font-size: 33px;
+  line-height: 1.1;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+.role {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 12px 5px;
+  background: var(--orange);
+  font-size: 20px;
+  font-weight: 600;
+}
+.foot {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 46px;
+  font-size: 18px;
+}
+.foot span:first-child {
+  font-weight: 700;
+}
+@media (max-width: 1080px) {
+  .wrap {
+    width: min(100%, 380px);
+    margin: 0 auto;
+  }
+}
+@media (max-width: 480px) {
+  .strap {
+    height: 100px;
+  }
+}
